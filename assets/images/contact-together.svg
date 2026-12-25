@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="wallDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22201b"/>
+      <stop offset="55%" stop-color="#12110e"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="sunShaft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf3d5" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="armTone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5c365"/>
+      <stop offset="55%" stop-color="#b38e24"/>
+      <stop offset="100%" stop-color="#3b2f13"/>
+    </linearGradient>
+    <filter id="shadowBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#wallDark)"/>
+
+  <!-- Diagonal Sunlight Beam across Wall (from Page 23) -->
+  <polygon points="150,0 600,0 600,455 0,600 0,315" fill="url(#sunShaft)"/>
+
+  <!-- Expressive Cast Shadow on Textured Wall -->
+  <g fill="#050507" opacity="0.78" filter="url(#shadowBlur)">
+    <path d="M58 550 C110 428 188 354 276 318 C306 306 336 316 346 340 C324 360 296 382 284 406 C326 398 364 410 374 434 C346 452 314 468 296 488 C324 494 342 512 336 532 C272 548 168 574 58 550 Z"/>
+  </g>
+
+  <!-- Reaching Hand Silhouette & Gold Contour -->
+  <path d="M0 118 L222 264 C262 290 302 318 338 344 C354 356 344 380 322 368 L272 342 L372 388 C390 396 382 420 362 414 L288 384 L348 426 C362 436 350 456 330 446 L256 402 L298 446 C310 458 294 474 278 462 L212 402 L0 248 Z" fill="url(#armTone)" fill-opacity="0.22" stroke="#e5c365" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Poetic Meeting Point -->
+  <circle cx="388" cy="396" r="7" fill="#fbf3d5"/>
+  <circle cx="388" cy="396" r="24" fill="none" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="388" cy="396" r="42" fill="none" stroke="#d4af37" stroke-opacity="0.2" stroke-dasharray="4 6"/>
+
+  <text x="48" y="550" fill="#d4af37" font-family="Georgia, serif" font-style="italic" font-size="21" opacity="0.88">Global Partnerships • Let’s Work Together</text>
+</svg>

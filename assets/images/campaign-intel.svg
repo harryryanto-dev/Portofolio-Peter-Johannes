@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="deskBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07122a"/>
+      <stop offset="52%" stop-color="#0a0c12"/>
+      <stop offset="100%" stop-color="#220816"/>
+    </linearGradient>
+    <linearGradient id="i9Box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="neonBlur"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#deskBg)"/>
+
+  <!-- RGB Desk Pad Glow -->
+  <rect x="44" y="424" width="712" height="4" rx="2" fill="#ef4444" opacity="0.8"/>
+  <rect x="44" y="424" width="350" height="4" rx="2" fill="#38bdf8" opacity="0.85"/>
+
+  <!-- Liquid-Cooled Gaming PC Case (Left) -->
+  <rect x="58" y="64" width="210" height="330" rx="14" fill="#090d18" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="74" y="82" width="178" height="294" rx="8" fill="#0d1324"/>
+  <!-- Glowing Cooling Fans -->
+  <circle cx="163" cy="148" r="38" fill="#0ea5e9" opacity="0.16" filter="url(#neonBlur)"/>
+  <circle cx="163" cy="148" r="38" fill="none" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="163" cy="148" r="10" fill="#38bdf8"/>
+  <circle cx="163" cy="252" r="38" fill="none" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="163" cy="252" r="10" fill="#d4af37"/>
+  <!-- GPU Glow -->
+  <rect x="92" y="320" width="142" height="22" rx="4" fill="#1e293b" stroke="#f3de9b" stroke-opacity="0.6"/>
+
+  <!-- Widescreen Monitor (Right) -->
+  <rect x="464" y="76" width="286" height="214" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="478" y="90" width="258" height="184" rx="6" fill="#0284c7"/>
+  <path d="M478 220 Q560 120 650 190 T736 140 L736 274 L478 274 Z" fill="#1d4ed8" opacity="0.7"/>
+  <rect x="592" y="290" width="30" height="72" fill="#1e293b"/>
+
+  <!-- Shadow under Core i9 Box -->
+  <ellipse cx="395" cy="434" rx="165" ry="20" fill="#000" opacity="0.72"/>
+
+  <!-- 12th Gen Intel Core i9 Box -->
+  <rect x="270" y="128" width="250" height="298" rx="14" fill="url(#i9Box)" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="284" y="142" width="222" height="270" rx="10" fill="none" stroke="#60a5fa" stroke-opacity="0.35"/>
+  <!-- i9 Badge -->
+  <rect x="442" y="154" width="54" height="38" rx="6" fill="#0f172a" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="469" y="179" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="18">i9</text>
+  <text x="395" y="220" text-anchor="middle" fill="#93c5fd" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="3">12TH GEN</text>
+  <text x="395" y="292" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="3">CORE</text>
+  <text x="395" y="324" text-anchor="middle" fill="#f3de9b" font-family="Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="4">UNLOCKED</text>
+
+  <text x="58" y="466" fill="#60a5fa" font-family="Arial, sans-serif" font-weight="900" font-size="24">intel.</text>
+</svg>

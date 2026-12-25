@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="studio" cx="48%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#2c303c"/>
+      <stop offset="55%" stop-color="#101218"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </radialGradient>
+    <linearGradient id="titanium" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="30%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf3d5"/>
+      <stop offset="50%" stop-color="#e5c365"/>
+      <stop offset="100%" stop-color="#b38e24"/>
+    </linearGradient>
+    <linearGradient id="handTone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8d5a42"/>
+      <stop offset="100%" stop-color="#4a2b1d"/>
+    </linearGradient>
+    <filter id="glowSoft"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#studio)"/>
+  <circle cx="400" cy="250" r="190" fill="none" stroke="#d4af37" stroke-opacity="0.16"/>
+  <circle cx="400" cy="250" r="135" fill="#d4af37" opacity="0.06" filter="url(#glowSoft)"/>
+
+  <!-- Brand Lockup -->
+  <rect x="58" y="48" width="116" height="36" rx="6" fill="#0046ff"/>
+  <text x="116" y="72" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="2">TECNO</text>
+
+  <!-- Left Typography -->
+  <text x="160" y="232" fill="#e2ddd4" font-family="Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="1">SPARK</text>
+  <text x="196" y="264" fill="#d4af37" font-family="Georgia, serif" font-style="italic" font-size="28">Slim</text>
+
+  <!-- Right Spec Callout -->
+  <text x="476" y="232" fill="url(#goldText)" font-family="Arial, sans-serif" font-weight="800" font-size="56" letter-spacing="-1">5.75mm</text>
+  <text x="478" y="264" fill="#b9b2a4" font-family="Arial, sans-serif" font-size="15">Industry’s Slimmest Phone</text>
+  <text x="478" y="288" fill="#7e786c" font-family="Arial, sans-serif" font-size="14">Powerful 5200mAh Battery</text>
+
+  <!-- Hand Holding Slim Profile Phone (from Page 14) -->
+  <path d="M210 500 C255 430 305 380 356 348 C372 338 386 356 376 378 L345 450 L328 500 Z" fill="url(#handTone)"/>
+  <path d="M350 326 C374 316 392 324 394 344 C396 364 374 374 352 368 Z" fill="url(#handTone)"/>
+
+  <!-- Razor-Thin 5.75mm Titanium Phone Profile -->
+  <rect x="394" y="64" width="14" height="362" rx="7" fill="url(#titanium)" stroke="#f3de9b" stroke-opacity="0.55" stroke-width="1"/>
+  <!-- Camera Island Bump -->
+  <rect x="387" y="92" width="8" height="62" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8"/>
+  <circle cx="389" cy="108" r="2.8" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <circle cx="389" cy="134" r="2.8" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <!-- Side Power/Volume Keys -->
+  <rect x="408" y="156" width="2.5" height="36" rx="1" fill="#d4af37"/>
+  <rect x="408" y="204" width="2.5" height="22" rx="1" fill="#f3de9b"/>
+  <!-- Specular vertical rim gleam -->
+  <line x1="401" y1="74" x2="401" y2="416" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.2"/>
+
+  <!-- Thumb resting on side -->
+  <path d="M372 386 C392 382 406 390 404 406 C402 420 384 422 366 414 Z" fill="#7a4c36"/>
+  <ellipse cx="401" cy="442" rx="44" ry="8" fill="#d4af37" opacity="0.22"/>
+</svg>

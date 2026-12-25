@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="gtStage" cx="50%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#0f4c75"/>
+      <stop offset="55%" stop-color="#081628"/>
+      <stop offset="100%" stop-color="#04070e"/>
+    </radialGradient>
+    <linearGradient id="boxSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="cyanGlow"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#gtStage)"/>
+
+  <!-- Header -->
+  <text x="58" y="72" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="2">GT 50 Pro</text>
+  <text x="58" y="96" fill="#38bdf8" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="3.5">INFINIX COOLING EDITION</text>
+
+  <!-- Reflection Floor -->
+  <rect x="0" y="405" width="800" height="95" fill="#03060c" opacity="0.72"/>
+
+  <!-- Left Collector Box -->
+  <rect x="92" y="182" width="118" height="218" rx="10" fill="url(#boxSilver)" stroke="#94a3b8"/>
+  <text x="151" y="232" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-weight="800" font-size="14">GT50Pro</text>
+
+  <!-- Main Cooling Edition Retail Box -->
+  <rect x="234" y="128" width="196" height="272" rx="12" fill="url(#boxSilver)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="332" y="168" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="2">Infinix</text>
+  <text x="332" y="214" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-weight="900" font-size="22">GT50Pro</text>
+  <circle cx="332" cy="296" r="42" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="332" cy="296" r="26" fill="none" stroke="#0ea5e9" stroke-width="2.5"/>
+
+  <!-- Cyber-Mecha GT 50 Pro Phone -->
+  <rect x="462" y="166" width="132" height="252" rx="20" fill="#0f172a" stroke="#2dd4bf" stroke-width="2.5"/>
+  <path d="M488 220 L568 248 L508 298 L572 342" fill="none" stroke="#2dd4bf" stroke-width="6" opacity="0.35" filter="url(#cyanGlow)"/>
+  <path d="M488 220 L568 248 L508 298 L572 342" fill="none" stroke="#5eead4" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Camera Island -->
+  <rect x="478" y="184" width="48" height="48" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="494" cy="200" r="6" fill="#020617" stroke="#38bdf8"/>
+  <circle cx="512" cy="216" r="6" fill="#020617" stroke="#38bdf8"/>
+
+  <!-- Magnetic Cooler Fan & Accessories -->
+  <circle cx="668" cy="348" r="48" fill="#1e293b" stroke="#d4af37" stroke-width="2"/>
+  <circle cx="668" cy="348" r="32" fill="#0f172a" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="668" cy="348" r="10" fill="#38bdf8"/>
+  <rect x="628" y="182" width="84" height="106" rx="10" fill="#1e293b" stroke="#475569"/>
+  <circle cx="670" cy="235" r="22" fill="none" stroke="#38bdf8" stroke-width="2"/>
+</svg>

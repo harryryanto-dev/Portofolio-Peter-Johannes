@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080a14"/><stop offset="55%" stop-color="#111424"/><stop offset="100%" stop-color="#1a1020"/></linearGradient>
+    <linearGradient id="fascia" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ec4899"/><stop offset="48%" stop-color="#db2777"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="boothWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#cbd5e1"/></linearGradient>
+    <linearGradient id="screenBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="50%" stop-color="#0f172a"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    <radialGradient id="spotGlow" cx="50%" cy="20%" r="60%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.38"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <filter id="blurGlow"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <ellipse cx="400" cy="110" rx="340" ry="120" fill="url(#spotGlow)"/>
+
+  <!-- Exhibition Hall Ceiling Truss -->
+  <g stroke="#334155" stroke-width="2" opacity="0.6">
+    <line x1="0" y1="32" x2="800" y2="32"/>
+    <line x1="120" y1="0" x2="180" y2="62"/>
+    <line x1="340" y1="0" x2="360" y2="62"/>
+    <line x1="460" y1="0" x2="440" y2="62"/>
+    <line x1="680" y1="0" x2="620" y2="62"/>
+  </g>
+
+  <!-- Overhead Magenta/Crimson CHiQ Exhibition Canopy (from Page 13) -->
+  <path d="M55 62 L745 62 L715 114 L85 114 Z" fill="url(#fascia)"/>
+  <path d="M55 62 L745 62 L715 114 L85 114 Z" fill="#ec4899" opacity="0.25" filter="url(#blurGlow)"/>
+  <text x="200" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="22" letter-spacing="3">CHiQ</text>
+  <text x="400" y="96" text-anchor="middle" fill="#f3de9b" font-family="Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="4">IFA BERLIN EXHIBITION</text>
+  <text x="610" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="2">MDG</text>
+
+  <!-- Main Illuminated Exhibition Structure -->
+  <rect x="95" y="128" width="610" height="252" rx="12" fill="#0d1326" stroke="#d4af37" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Left White Booth Pillar -->
+  <rect x="115" y="142" width="170" height="224" rx="8" fill="url(#boothWall)"/>
+  <text x="200" y="182" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-weight="900" font-size="22" letter-spacing="2">CHiQ</text>
+  <rect x="140" y="206" width="120" height="90" rx="6" fill="#0f172a"/>
+  <rect x="148" y="214" width="104" height="74" rx="4" fill="url(#screenBlue)"/>
+  <text x="200" y="256" text-anchor="middle" fill="#7dd3fc" font-family="Arial, sans-serif" font-weight="700" font-size="12">GAMING HUB</text>
+
+  <!-- Center Stage Interactive Screen -->
+  <rect x="302" y="142" width="235" height="224" rx="8" fill="#070d1f" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="316" y="156" width="207" height="145" rx="6" fill="url(#screenBlue)"/>
+  <circle cx="420" cy="228" r="44" fill="none" stroke="#d4af37" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="420" y="224" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="16">8K SMART</text>
+  <text x="420" y="244" text-anchor="middle" fill="#f3de9b" font-family="Arial, sans-serif" font-weight="700" font-size="12">LIVE DEMO</text>
+  <!-- Stage Platform -->
+  <rect x="328" y="324" width="184" height="24" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+
+  <!-- Right Exhibition Zone -->
+  <rect x="554" y="142" width="134" height="224" rx="8" fill="#111827" stroke="#d4af37" stroke-opacity="0.35"/>
+  <rect x="572" y="168" width="98" height="140" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="621" y="232" text-anchor="middle" fill="#f3de9b" font-family="Arial, sans-serif" font-weight="700" font-size="11">SMART HOME</text>
+  <text x="621" y="248" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10">APPLIANCES</text>
+
+  <!-- Reflective Exhibition Floor -->
+  <polygon points="0,380 800,380 800,500 0,500" fill="#060811"/>
+  <g stroke="#d4af37" stroke-opacity="0.16" stroke-width="1">
+    <line x1="95" y1="380" x2="20" y2="500"/>
+    <line x1="290" y1="380" x2="245" y2="500"/>
+    <line x1="510" y1="380" x2="555" y2="500"/>
+    <line x1="705" y1="380" x2="780" y2="500"/>
+    <line x1="0" y1="422" x2="800" y2="422"/>
+    <line x1="0" y1="464" x2="800" y2="464"/>
+  </g>
+
+  <!-- Creators & Visitors Filming -->
+  <g fill="#04050a" stroke="#d4af37" stroke-opacity="0.22" stroke-width="1">
+    <circle cx="176" cy="378" r="14"/><path d="M154 456 C154 402 198 402 198 456 Z"/>
+    <circle cx="272" cy="366" r="15"/><path d="M248 462 C248 394 296 394 296 462 Z"/>
+    <circle cx="420" cy="310" r="13"/><path d="M402 368 C402 326 438 326 438 368 Z"/>
+    <circle cx="536" cy="372" r="15"/><path d="M512 465 C512 398 560 398 560 465 Z"/>
+    <circle cx="642" cy="382" r="14"/><path d="M620 462 C620 406 664 406 664 462 Z"/>
+  </g>
+  <!-- Smartphone camera glow in creator's hand -->
+  <rect x="292" y="378" width="12" height="20" rx="2" fill="#38bdf8" stroke="#ffffff" stroke-width="1"/>
+</svg>

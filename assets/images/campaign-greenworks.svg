@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="lawnBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17341a"/>
+      <stop offset="45%" stop-color="#102413"/>
+      <stop offset="100%" stop-color="#071109"/>
+    </linearGradient>
+    <linearGradient id="limeDeck" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="50%" stop-color="#84cc16"/>
+      <stop offset="100%" stop-color="#4d7c0f"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="80%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#lawnBg)"/>
+  <rect width="800" height="500" fill="url(#sunGlow)"/>
+
+  <!-- Subtle grass stripes -->
+  <g fill="#1a3a1e" opacity="0.35">
+    <polygon points="0,330 800,295 800,340 0,375"/>
+    <polygon points="0,415 800,380 800,435 0,470"/>
+  </g>
+
+  <ellipse cx="385" cy="402" rx="265" ry="44" fill="#000" opacity="0.52"/>
+
+  <!-- Brand Lockup -->
+  <rect x="56" y="46" width="174" height="44" rx="8" fill="#65a30d"/>
+  <text x="143" y="75" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="20">greenworks</text>
+
+  <!-- Grass Catcher Bag -->
+  <path d="M440 240 L560 222 L575 335 L465 348 Z" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
+  <text x="515" y="295" text-anchor="middle" fill="#a3e635" font-family="Arial, sans-serif" font-weight="700" font-size="13" transform="rotate(-8 515 295)">greenworks</text>
+
+  <!-- Handlebar Assembly -->
+  <path d="M460 278 L600 94 L665 94" fill="none" stroke="#cbd5e1" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M594 94 L670 94" fill="none" stroke="#84cc16" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Mower Deck Body -->
+  <path d="M185 350 Q235 236 455 246 L525 312 L505 378 L175 378 Z" fill="url(#limeDeck)" stroke="#ecfccb" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="275" y="218" width="136" height="58" rx="10" fill="#18181b" stroke="#84cc16" stroke-width="2.5"/>
+  <text x="343" y="246" text-anchor="middle" fill="#ecfccb" font-family="Arial, sans-serif" font-weight="800" font-size="14">LITHIUM</text>
+  <text x="343" y="264" text-anchor="middle" fill="#a3e635" font-family="Arial, sans-serif" font-weight="800" font-size="15">40V</text>
+
+  <!-- Wheels -->
+  <circle cx="235" cy="378" r="44" fill="#18181b" stroke="#9ca3af" stroke-width="6"/>
+  <circle cx="235" cy="378" r="20" fill="#d4af37"/>
+  <circle cx="478" cy="368" r="56" fill="#18181b" stroke="#9ca3af" stroke-width="6"/>
+  <circle cx="478" cy="368" r="24" fill="#d4af37"/>
+
+  <!-- 40V Battery Pack & Charger -->
+  <rect x="568" y="346" width="112" height="56" rx="8" fill="#1f2937" stroke="#84cc16" stroke-width="2"/>
+  <rect x="582" y="356" width="84" height="14" rx="3" fill="#84cc16"/>
+  <text x="624" y="390" text-anchor="middle" fill="#bef264" font-family="Arial, sans-serif" font-weight="700" font-size="12">40V BATTERY</text>
+
+  <rect x="692" y="360" width="64" height="42" rx="6" fill="#3f6212" stroke="#bef264" stroke-width="1.5"/>
+  <circle cx="724" cy="381" r="6" fill="#22c55e"/>
+</svg>

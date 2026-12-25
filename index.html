@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peter Johannes — Global Influencer Partnership Manager | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Peter Johannes, Global Influencer Partnership Manager with 5+ years of experience leading global KOL ecosystems across APAC, EU, the US, and emerging markets." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress & Ambient Gold Layers -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="gold-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-top-right" aria-hidden="true"></div>
+  <div class="ambient-orb orb-bottom-left" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Floating Glassmorphic Navbar -->
+  <header class="floating-nav-wrap">
+    <nav class="floating-nav" id="floatingNav" aria-label="Main Navigation">
+      <a href="#home" class="nav-brand">
+        <span class="nav-monogram">PJ</span>
+        <span class="nav-brand-text">Peter Johannes</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#network" class="nav-link">Brands</a></li>
+        <li><a href="#campaigns" class="nav-link">Campaigns</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-gold-sm">Let’s Work Together ↗</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Floating Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#home" class="mobile-link active">Home <span>01</span></a>
+    <a href="#about" class="mobile-link">About Me <span>02</span></a>
+    <a href="#experience" class="mobile-link">My Experience <span>03</span></a>
+    <a href="#skills" class="mobile-link">Personal Skills & Tools <span>04</span></a>
+    <a href="#network" class="mobile-link">Trusted Brand Network <span>05</span></a>
+    <a href="#campaigns" class="mobile-link">Campaigns & Collaborations <span>06</span></a>
+    <a href="#contact" class="mobile-link">Contact & Collaborate <span>07</span></a>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         HERO SECTION (PAGE 1)
+         =================================================================== -->
+    <section id="home" class="hero">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <svg class="hero-sunburst" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,4 114,32 142,14 140,45 173,41 157,70 190,81 163,100 190,119 157,130 173,159 140,155 142,186 114,168 100,196 86,168 58,186 60,155 27,159 43,130 10,119 37,100 10,81 43,70 27,41 60,45 58,14 86,32" fill="none" stroke="#d4af37" stroke-width="0.9"/>
+      </svg>
+      <svg class="hero-sunburst-left" viewBox="0 0 200 200" aria-hidden="true">
+        <polygon points="100,4 114,32 142,14 140,45 173,41 157,70 190,81 163,100 190,119 157,130 173,159 140,155 142,186 114,168 100,196 86,168 58,186 60,155 27,159 43,130 10,119 37,100 10,81 43,70 27,41 60,45 58,14 86,32" fill="none" stroke="#d4af37" stroke-width="0.8"/>
+      </svg>
+
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-pill hero-stagger-1">
+            <span class="pulse-dot"></span>
+            Global Influencer Partnership Manager • 5 Years Experience
+          </div>
+
+          <h1 class="hero-title hero-stagger-2">PORTFOLIO</h1>
+          <p class="hero-name hero-stagger-3">Peter Johannes</p>
+          <p class="hero-tagline hero-stagger-4">
+            Building high-impact global KOL ecosystems, cross-border creator collaborations, and performance-driven partnerships across APAC, EU, the US, and emerging markets.
+          </p>
+
+          <div class="hero-cta-row hero-stagger-5">
+            <a href="#campaigns" class="btn-primary-gold">
+              Explore 16 Case Studies
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#about" class="btn-secondary-outline">
+              About Peter Johannes
+            </a>
+          </div>
+
+          <div class="hero-metrics hero-stagger-6">
+            <div class="hero-metric-item">
+              <div class="hero-metric-value" data-count="5" data-suffix="+">5+</div>
+              <div class="hero-metric-label">Years Global Experience</div>
+            </div>
+            <div class="hero-metric-item">
+              <div class="hero-metric-value" data-count="47" data-suffix="M+">47M+</div>
+              <div class="hero-metric-label">Peak Campaign Views</div>
+            </div>
+            <div class="hero-metric-item">
+              <div class="hero-metric-value" data-count="16" data-suffix="">16</div>
+              <div class="hero-metric-label">Featured Case Studies</div>
+            </div>
+            <div class="hero-metric-item">
+              <div class="hero-metric-value" data-count="65" data-suffix="+">65+</div>
+              <div class="hero-metric-label">Trusted Global Brands</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold Marquee Ticker -->
+    <div class="gold-marquee-wrap" aria-hidden="true">
+      <div class="gold-marquee-track">
+        <span>APAC</span><i class="marquee-dot">✦</i>
+        <span>EUROPEAN UNION</span><i class="marquee-dot">✦</i>
+        <span>UNITED STATES</span><i class="marquee-dot">✦</i>
+        <span>EMERGING MARKETS</span><i class="marquee-dot">✦</i>
+        <span>TECNO</span><i class="marquee-dot">✦</i>
+        <span>INTEL</span><i class="marquee-dot">✦</i>
+        <span>ASUS</span><i class="marquee-dot">✦</i>
+        <span>HAIER</span><i class="marquee-dot">✦</i>
+        <span>TCL</span><i class="marquee-dot">✦</i>
+        <span>INFINIX</span><i class="marquee-dot">✦</i>
+        <span>JOMOO</span><i class="marquee-dot">✦</i>
+        <span>iFLYTEK</span><i class="marquee-dot">✦</i>
+        <span>DAREU</span><i class="marquee-dot">✦</i>
+        <span>GREENWORKS</span><i class="marquee-dot">✦</i>
+        <span>CHiQ</span><i class="marquee-dot">✦</i>
+        <span>GLOCALME</span><i class="marquee-dot">✦</i>
+        <span>MILESEEY</span><i class="marquee-dot">✦</i>
+        <span>BEAR</span><i class="marquee-dot">✦</i>
+        <span>APAC</span><i class="marquee-dot">✦</i>
+        <span>EUROPEAN UNION</span><i class="marquee-dot">✦</i>
+        <span>UNITED STATES</span><i class="marquee-dot">✦</i>
+        <span>EMERGING MARKETS</span><i class="marquee-dot">✦</i>
+        <span>TECNO</span><i class="marquee-dot">✦</i>
+        <span>INTEL</span><i class="marquee-dot">✦</i>
+        <span>ASUS</span><i class="marquee-dot">✦</i>
+        <span>HAIER</span><i class="marquee-dot">✦</i>
+        <span>TCL</span><i class="marquee-dot">✦</i>
+        <span>INFINIX</span><i class="marquee-dot">✦</i>
+        <span>JOMOO</span><i class="marquee-dot">✦</i>
+        <span>iFLYTEK</span><i class="marquee-dot">✦</i>
+        <span>DAREU</span><i class="marquee-dot">✦</i>
+        <span>GREENWORKS</span><i class="marquee-dot">✦</i>
+        <span>CHiQ</span><i class="marquee-dot">✦</i>
+        <span>GLOCALME</span><i class="marquee-dot">✦</i>
+        <span>MILESEEY</span><i class="marquee-dot">✦</i>
+        <span>BEAR</span><i class="marquee-dot">✦</i>
+      </div>
+    </div>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         ABOUT ME SECTION (PAGE 2)
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="portrait-frame reveal">
+            <div class="portrait-inner">
+              <img
+                src="assets/images/peter-portrait.jpg"
+                alt="Peter Johannes — Global Influencer Partnership Manager"
+                class="portrait-img"
+                id="portraitImg"
+              />
+              <div class="portrait-fallback" id="portraitFallback">
+                <svg viewBox="0 0 120 120" width="94" height="94" aria-hidden="true">
+                  <circle cx="60" cy="60" r="56" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="4 4"/>
+                  <circle cx="60" cy="44" r="18" fill="rgba(212,175,55,0.18)" stroke="#e5c365" stroke-width="1.5"/>
+                  <path d="M26 98 C28 74 44 66 60 66 C76 66 92 74 94 98" fill="rgba(212,175,55,0.12)" stroke="#e5c365" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span style="margin-top:16px;font-family:var(--font-serif);font-style:italic;font-size:1.5rem;color:var(--gold-200);">Peter Johannes</span>
+                <span style="margin-top:6px;font-size:0.78rem;color:var(--text-muted);max-width:220px;">Global Influencer Partnership Manager</span>
+              </div>
+              <div class="portrait-badge-float">
+                <span class="portrait-badge-title">PETER JOHANNES</span>
+                <span class="portrait-badge-exp">5 Years Experience</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="section-header" style="margin-bottom:22px;">
+              <span class="section-kicker">01 / Profile</span>
+              <h2 class="section-title">About <span class="gold-italic">Me</span></h2>
+            </div>
+
+            <div class="exp-tag">✦ 5 Years Experience • Global KOL Strategy</div>
+            <h3 class="about-name-lockup">PETER JOHANNES</h3>
+
+            <div class="about-bio">
+              <p>
+                I’m a <strong>Global Influencer Partnership Manager</strong> specializing in
+                <strong>building and executing high-impact influencer marketing strategies across international markets</strong>.
+                I lead end-to-end KOL campaigns on a global scale—overseeing talent strategy,
+                cross-border collaborations, and performance-driven execution across regions including
+                <strong>APAC, EU, the US, and emerging markets</strong>.
+              </p>
+              <p>
+                My focus goes beyond creator management. I specialize in building
+                <strong>KOL ecosystems and strategic partnerships</strong> that align with business objectives,
+                combining influencers, KOCs, brand collaborations, sponsorships, and affiliate/IB networks to drive
+                <strong>GMV growth, brand awareness, customer acquisition, and market expansion</strong>.
+                My strengths lie in <strong>partnership development, commercial negotiations, regional expansion, and team leadership</strong>.
+              </p>
+            </div>
+
+            <div class="about-regions">
+              <span class="region-chip">🌏 APAC</span>
+              <span class="region-chip">🇪🇺 European Union</span>
+              <span class="region-chip">🇺🇸 United States</span>
+              <span class="region-chip">🚀 Emerging Markets</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         MY EXPERIENCE SECTION (PAGE 3)
+         =================================================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-kicker">02 / Career Journey</span>
+          <h2 class="section-title">My <span class="gold-italic">Experience</span></h2>
+          <p class="section-subtitle">
+            Cross-border leadership spanning FinTech, global KOL agencies, international entertainment IPs, and public relations.
+          </p>
+        </div>
+
+        <div class="experience-grid" id="experienceGrid"></div>
+
+        <blockquote class="experience-quote reveal">
+          “Passionate about connecting brands with audiences through authentic storytelling and strategic creator partnerships. With experience spanning PR and global KOL management, I specialize in crafting campaigns that not only build awareness but also drive real business results in competitive markets.”
+        </blockquote>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         PERSONAL SKILLS & TOOLS (PAGE 4)
+         =================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Core Capabilities</span>
+          <h2 class="section-title">Personal <span class="gold-italic">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+
+        <div class="tools-block reveal">
+          <h3 class="tools-heading">Tools &amp; Apps</h3>
+          <div class="tools-grid" id="toolsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         TRUSTED BRAND NETWORK (PAGE 5)
+         =================================================================== -->
+    <section id="network" class="section">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-kicker">04 / Ecosystem</span>
+          <h2 class="section-title">Trusted Brand <span class="gold-italic">Network</span></h2>
+          <p class="section-subtitle">
+            I build and execute <strong>integrated influencer strategies across global markets, managing the full lifecycle from creator sourcing and negotiation to content delivery and performance tracking</strong>. My approach blends analytical thinking with creative storytelling to ensure every campaign delivers tangible business outcomes.
+          </p>
+        </div>
+
+        <div class="network-tabs reveal" id="networkTabs">
+          <button class="filter-btn active" data-net-filter="all">All Brands</button>
+          <button class="filter-btn" data-net-filter="ecommerce">E-Commerce</button>
+          <button class="filter-btn" data-net-filter="branding">Branding</button>
+          <button class="filter-btn" data-net-filter="app">Apps &amp; Platforms</button>
+        </div>
+
+        <div id="networkContainer" class="reveal"></div>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         CAMPAIGNS & COLLABORATIONS (PAGES 6 - 22)
+         =================================================================== -->
+    <section id="campaigns" class="section">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-kicker">05 / Proven Impact</span>
+          <h2 class="section-title">Campaigns &amp; <span class="gold-italic">Collaborations</span></h2>
+          <p class="section-subtitle">
+            Partnering with global agencies &amp; leading brands to turn creator storytelling into measurable views, traffic, brand trust, and product sales.
+          </p>
+        </div>
+
+        <!-- Page 6 Agency Pillars -->
+        <div class="pillars-grid reveal" id="pillarsGrid"></div>
+
+        <!-- Campaign Category Filters -->
+        <div class="network-tabs reveal" id="campaignFilters">
+          <button class="filter-btn active" data-camp-filter="all">All Case Studies (16)</button>
+          <button class="filter-btn" data-camp-filter="smarthome">Smart Home &amp; Appliances</button>
+          <button class="filter-btn" data-camp-filter="consumer">Smartphones &amp; Consumer Tech</button>
+          <button class="filter-btn" data-camp-filter="gaming">Gaming &amp; PC Hardware</button>
+          <button class="filter-btn" data-camp-filter="entertainment">Animation &amp; Pet Tech</button>
+        </div>
+
+        <!-- All 16 Campaigns (Pages 7 - 22) -->
+        <div class="campaigns-grid" id="campaignsGrid"></div>
+      </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- ===================================================================
+         CONTACT SECTION (PAGE 23)
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div>
+            <span class="section-kicker">06 / Get In Touch</span>
+            <h2 class="section-title">Let’s Work <span class="gold-italic">Together</span></h2>
+            <p class="section-subtitle" style="margin-top:12px;">
+              Open to global KOL partnership leadership, cross-border campaign strategy, and brand expansion collaborations.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item-wrap">
+                <a href="tel:+6281317206744" class="contact-item">
+                  <span class="contact-arrow">↗</span>
+                  <div>
+                    <div class="contact-label">Phone Number</div>
+                    <div class="contact-value">081317206744</div>
+                  </div>
+                </a>
+                <button type="button" class="copy-btn" data-copy="081317206744" aria-label="Copy Phone Number" title="Copy Phone Number">Copy</button>
+              </div>
+
+              <div class="contact-item-wrap">
+                <a href="mailto:Peterpratama226@gmail.com" class="contact-item">
+                  <span class="contact-arrow">↗</span>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">Peterpratama226@gmail.com</div>
+                  </div>
+                </a>
+                <button type="button" class="copy-btn" data-copy="Peterpratama226@gmail.com" aria-label="Copy Email Address" title="Copy Email Address">Copy</button>
+              </div>
+
+              <a href="https://www.linkedin.com/in/peterjohannespratama" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-arrow">↗</span>
+                <div>
+                  <div class="contact-label">LinkedIn</div>
+                  <div class="contact-value">www.linkedin.com/in/peterjohannespratama</div>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <span class="contact-arrow">📍</span>
+                <div>
+                  <div class="contact-label">Address</div>
+                  <div class="contact-value">Indonesia</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-art-wrap">
+            <img src="assets/images/contact-together.svg" alt="Let's Work Together — Editorial Shadow Artwork" id="contactArtImg" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 <strong>Peter Johannes</strong> — Global Influencer Partnership Manager. Crafted with precision.</p>
+    </div>
+  </footer>
+
+  <!-- Campaign Case Study Lightbox Modal -->
+  <div class="modal-backdrop" id="campaignModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close Case Study">✕</button>
+      <div class="modal-content-grid" id="modalBody"></div>
+      <div class="modal-nav-bar">
+        <button class="modal-nav-btn" id="modalPrev">← Previous Case Study</button>
+        <button class="modal-nav-btn" id="modalNext">Next Case Study →</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top" title="Back to Top">↑</button>
+  <div class="gold-toast" id="goldToast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
